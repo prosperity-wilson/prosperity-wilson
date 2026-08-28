@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prosper W. Wilson — software developer building practical technology for problems worth solving.">
+  <title>Prosper W. Wilson | Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dist/css/styles.css">
+</head>
+<body>
+  <div class="site-noise" aria-hidden="true"></div>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Prosper W. Wilson home">
+        <span class="brand-mark">PW</span><span>PROSPER WILSON</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#about">About</a><a href="#technologies">Technologies</a><a href="#projects">Projects</a><a href="#healthyme">HealthyMe</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Let's Work Together</a>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation"><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <a href="#about">About</a><a href="#technologies">Technologies</a><a href="#projects">Projects</a><a href="#healthyme">HealthyMe</a><a href="#contact">Contact</a>
+      <a class="mobile-cta" href="#contact">Let's Work Together</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow"><span class="status-dot"></span> SOFTWARE DEVELOPER · LIBERIA</p>
+          <h1>I build technology for <span>problems worth solving.</span></h1>
+          <p class="lead">I build practical digital products with Python, web technologies, databases and a systems-first mindset — turning ideas into software that people can actually use.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View My Work <span>↗</span></a>
+            <a class="button secondary" href="#contact">Let's Work Together</a>
+          </div>
+          <div class="availability"><span></span> Open to opportunities · freelance work · collaborations</div>
+        </div>
+
+        <div class="hero-visual" data-reveal data-delay="120">
+          <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+          <div class="code-card signature-card">
+            <div class="code-head"><span class="traffic"><i></i><i></i><i></i></span><span>developer.py</span><span class="code-label">PYTHON</span></div>
+            <pre><code><span class="kw">class</span> <span class="type">Developer</span>(<span class="type">Learning</span>):
+
+    <span class="kw">def</span> <span class="fn">__init__</span>(self):
+        <span class="kw">super</span>().__init__()
+        self.growth = <span class="str">"relentless"</span>
+        self.curiosity = <span class="str">"active"</span>
+        self.mission = <span class="str">"build useful things"</span>
+
+    <span class="kw">def</span> <span class="fn">build</span>(self):
+        <span class="kw">return</span> <span class="str">f"{self.growth} growth + "</span> \
+               <span class="str">f"{self.curiosity} curiosity → "</span> \
+               <span class="str">f"{self.mission}"</span>
+
+
+<span class="var">Prosper</span> = <span class="type">Developer</span>()
+<span class="fn">print</span>(<span class="var">Prosper</span>.build())</code></pre>
+            <div class="code-output"><span class="output-dot"></span> relentless growth + active curiosity → build useful things</div>
+          </div>
+          <div class="terminal-card">
+            <div class="terminal-head"><span>~/engineering</span><span>● online</span></div>
+            <div class="terminal-line"><span>$</span> build --purpose <b>solve.real.problems</b></div>
+            <div class="terminal-line dim">$ test --before-assume</div>
+            <div class="terminal-line dim">$ ship --learn --improve</div>
+          </div>
+          <div class="visual-note"><span>01</span> Build with purpose.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container split">
+        <div data-reveal><p class="eyebrow">ABOUT</p><h2>A developer who likes turning ideas into working systems.</h2></div>
+        <div class="body-copy" data-reveal data-delay="100">
+          <p class="accent-lead">I care about the space between an idea and something real.</p>
+          <p>I build software, develop web experiences, work with Python and databases, and use Linux as part of my development environment. I enjoy understanding a problem deeply enough to turn it into a system that can be tested, improved and used.</p>
+          <p>My work is still growing, but I take the craft seriously: learn what the problem requires, build deliberately, test what I build, listen to people, and keep improving.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process-section" id="mindset">
+      <div class="container">
+        <div class="section-heading" data-reveal><div><p class="eyebrow">APPROACH</p><h2>How I approach development.</h2></div><p>A process built on understanding, not assumptions.</p></div>
+        <div class="process-grid">
+          <article class="process-card" data-reveal><span>01</span><h3>Understand</h3><p>Understand the problem before writing the solution.</p></article>
+          <article class="process-card" data-reveal data-delay="60"><span>02</span><h3>Design</h3><p>Break the problem into clear systems and responsibilities.</p></article>
+          <article class="process-card" data-reveal data-delay="120"><span>03</span><h3>Build</h3><p>Turn the design into software that can actually run.</p></article>
+          <article class="process-card" data-reveal data-delay="180"><span>04</span><h3>Test</h3><p>Test the system instead of assuming it works.</p></article>
+          <article class="process-card" data-reveal data-delay="240"><span>05</span><h3>Listen</h3><p>Use feedback from real people to expose what code cannot.</p></article>
+          <article class="process-card featured-process" data-reveal data-delay="300"><span>06</span><h3>Improve</h3><p>Refine the product and move it forward.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tech-section" id="technologies">
+      <div class="container">
+        <div class="section-heading" data-reveal><div><p class="eyebrow">TECHNOLOGIES</p><h2>Tools I use to turn ideas into working software.</h2></div><p>Built around what I am using, building with and actively developing.</p></div>
+        <div class="tech-groups">
+          <div class="tech-group" data-reveal><p class="group-label">WEB</p><div class="tech-grid">
+            <div class="tech-card"><b>HTML</b><span>Semantic interfaces</span></div><div class="tech-card"><b>CSS</b><span>Responsive design</span></div><div class="tech-card"><b>JavaScript</b><span>Interactive web experiences</span></div>
+          </div></div>
+          <div class="tech-group" data-reveal data-delay="80"><p class="group-label">PROGRAMMING</p><div class="tech-grid">
+            <div class="tech-card"><b>Python</b><span>Applications & logic</span></div><div class="tech-card"><b>Django</b><span>Web development</span><small>Developing</small></div>
+          </div></div>
+          <div class="tech-group" data-reveal data-delay="140"><p class="group-label">DATA & BACKEND</p><div class="tech-grid">
+            <div class="tech-card"><b>SQL</b><span>Structured data</span></div><div class="tech-card"><b>SQLite</b><span>Application persistence</span></div><div class="tech-card"><b>Flask</b><span>Python web applications</span></div>
+          </div></div>
+          <div class="tech-group" data-reveal data-delay="200"><p class="group-label">SYSTEMS & DEVELOPMENT</p><div class="tech-grid">
+            <div class="tech-card"><b>Linux</b><span>Development environment</span></div><div class="tech-card"><b>Bash</b><span>Terminal & automation</span></div><div class="tech-card"><b>Git</b><span>Version control</span></div><div class="tech-card"><b>PyQt5</b><span>Desktop interfaces</span></div>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading" data-reveal><div><p class="eyebrow">SELECTED WORK</p><h2>Depth over quantity.</h2></div><p>Real projects. Honest claims. Work that shows how I think and build.</p></div>
+        <div class="project-stack">
+          <article class="project featured-project" data-reveal>
+            <div class="project-meta"><span>01 / FLAGSHIP PROJECT</span><span>HEALTH TECHNOLOGY · 2026</span></div>
+            <div class="project-content"><div><h3>HealthyMe</h3><p>A health-information and symptom-assessment application created to help people make better sense of symptoms and understand possible next steps.</p><div class="tag-row"><span>Python</span><span>PyQt5</span><span>SQLite</span><span>RapidFuzz</span></div></div><a class="text-link" href="#healthyme">Explore the case study <span>↗</span></a></div>
+            <div class="project-art healthyme-mini" aria-label="HealthyMe interface preview"><div class="mini-sidebar"><i></i><i class="active"></i><i></i><i></i></div><div class="mini-main"><div class="mini-top"><b>HealthyMe</b><span>Dashboard</span></div><div class="mini-cards"><div><small>Health overview</small><strong>Personalized</strong></div><div><small>Assessments</small><strong>Recent</strong></div><div><small>History</small><strong>Tracked</strong></div></div><div class="mini-chart"><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div>
+          </article>
+
+          <article class="project secondary-project" data-reveal data-delay="100">
+            <div class="project-meta"><span>02 / CLIENT PROJECT</span><span>WEB DEVELOPMENT</span></div>
+            <div class="project-two-grid"><div><h3>Emma's Products</h3><p>A responsive web experience created for a Liberia-based skincare and hair-care business, with product presentation and a customer ordering flow.</p><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive UI</span></div><a class="text-link" href="https://prosperity-wilson.github.io/emma-products/" target="_blank" rel="noopener noreferrer">View project <span>↗</span></a></div><div class="emma-art"><div class="browser-bar"><i></i><i></i><i></i><span>emma's products</span></div><div class="emma-hero"><small>SKINCARE · HAIR CARE</small><b>Products made<br>for your routine.</b></div><div class="emma-products"><div></div><div></div><div></div></div></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="healthyme-section" id="healthyme">
+      <div class="container">
+        <div class="case-intro" data-reveal><div><p class="eyebrow">01 / FLAGSHIP PROJECT</p><p class="case-category">HEALTH TECHNOLOGY · SOFTWARE · 2026</p><h2>HealthyMe</h2></div><p>From a question about symptoms to a working application — built, tested and taken through early user validation.</p></div>
+
+        <div class="story-grid">
+          <div data-reveal><p class="eyebrow">THE STORY</p><h3>What if software could make health information easier to understand?</h3></div>
+          <div class="body-copy" data-reveal data-delay="100"><p>HealthyMe began with a practical problem: people can experience symptoms without knowing how to make sense of what they are experiencing or what information they should consider next.</p><p>The idea became a working desktop application. I worked through the architecture, database design, symptom processing, NLP and fuzzy matching, knowledge layer, scoring, interface, testing, validation and packaging.</p><p>HealthyMe is not a replacement for diagnosis or care from a qualified medical professional. It is an evolving health-information and assessment tool.</p></div>
+        </div>
+
+        <div class="showcase-header" data-reveal><div><p class="eyebrow">PRODUCT SHOWCASE</p><h3>A working V1, with room to grow.</h3></div><p>These bespoke interface views show the product direction. Future concepts are clearly distinguished from current functionality.</p></div>
+
+        <div class="hm-showcase">
+          <div id="healthyme-preview-dashboard" class="hm-view hm-dashboard" data-reveal><div class="hm-shell"><aside><b>HƎ</b><i class="on"></i><i></i><i></i><i></i><i></i></aside><div class="hm-content"><header><strong>Dashboard</strong><span>HealthyMe</span></header><div class="hm-stat-grid"><div><small>Health overview</small><strong>Personal</strong><em>Up to date</em></div><div><small>Assessments</small><strong>Recent</strong><em>View history</em></div><div><small>Medicines</small><strong>Tracked</strong><em>Review</em></div></div><div class="hm-wide"><small>Recent activity</small><div><span>Symptom assessment</span><b>Recent</b></div><div><span>Health history</span><b>Updated</b></div></div></div></div><label>01 · Dashboard</label></div>
+
+          <div id="healthyme-preview-how-i-feel" class="hm-view" data-reveal data-delay="70"><div class="hm-shell"><aside><b>HƎ</b><i></i><i class="on"></i><i></i></aside><div class="hm-content"><header><strong>How I Feel</strong><span>Step 01</span></header><div class="hm-input"><small>Describe what you're experiencing</small><div>I have been experiencing headaches and mild fever for the past two days...</div><section><b>headache</b><b>fever</b><b>fatigue</b></section></div><div class="hm-actions"><span>Clear</span><strong>Analyze symptoms →</strong></div></div></div><label>02 · How I Feel</label></div>
+
+          <div id="healthyme-preview-assessment" class="hm-view" data-reveal data-delay="140"><div class="hm-shell"><aside><b>HƎ</b><i></i><i></i><i class="on"></i></aside><div class="hm-content"><header><strong>Assessment</strong><span>Question 03 / 07</span></header><div class="hm-progress"><span></span></div><div class="hm-question"><small>ASSESSMENT</small><strong>How long have you experienced these symptoms?</strong><b class="selected">Less than 24 hours</b><b>1–3 days</b><b>More than a week</b></div><div class="hm-actions"><span>Back</span><strong>Next →</strong></div></div></div><label>03 · Assessment</label></div>
+
+          <div id="healthyme-preview-results" class="hm-view results-view" data-reveal data-delay="210"><div class="hm-shell"><aside><b>HƎ</b><i></i><i></i><i></i><i class="on"></i></aside><div class="hm-content"><header><strong>Results</strong><span>Assessment complete</span></header><div class="result-grid"><div><small>TOP MATCH</small><strong>Common Cold</strong><em>Possible match</em></div><div><small>YOUR INPUT</small><strong>Symptoms</strong><em>Reviewed</em></div></div><div class="hm-wide"><small>Why this result appeared</small><p>The result is based on the symptoms and information provided.</p></div></div></div><label>04 · Results</label></div>
+
+          <div id="healthyme-preview-history" class="hm-view" data-reveal data-delay="280"><div class="hm-shell"><aside><b>HƎ</b><i></i><i></i><i></i><i></i><i class="on"></i></aside><div class="hm-content"><header><strong>Health History</strong><span>Records</span></header><div class="history-list"><div><span>Assessment</span><b>Recent</b></div><div><span>Medicine record</span><b>Tracked</b></div><div><span>Previous result</span><b>Saved</b></div></div><div class="hm-tabs"><b>History</b><span>Medicines</span></div></div></div><label>05 · History / Medicines</label></div>
+        </div>
+
+        <div class="architecture" data-reveal>
+          <div><div><p class="eyebrow">ENGINEERING</p><h3>Built as a system, not a screen.</h3><p>The V1 pipeline separates responsibilities so each stage can be tested and improved independently.</p></div><div class="arch-list"><span>01 <b>User input</b></span><span>02 <b>Symptom processing</b></span><span>03 <b>Knowledge & eligibility</b></span><span>04 <b>Disease scoring</b></span><span>05 <b>Result</b></span></div></div>
+          <div class="stack-card"><span>V1 STACK</span><b>Python</b><b>PyQt5</b><b>SQLite</b><b>RapidFuzz</b><b>Pandas</b><b>Matplotlib</b></div>
+        </div>
+
+        <div class="validation" data-reveal><div><p class="eyebrow">EARLY VALIDATION</p><h3>What early users helped reveal.</h3></div><div class="validation-grid"><article><b>What people understood</b><p>People were able to understand what HealthyMe does and generally navigate its core experience.</p></article><article><b>What people valued</b><p>Feedback highlighted concise explanations, symptom understanding and guidance toward possible next steps.</p></article><article><b>What we learned</b><p>There are opportunities to simplify parts of the assessment flow and reduce information overload on the results experience.</p></article></div></div>
+
+        <div class="partnership" data-reveal><div><p class="eyebrow">OPEN TO PARTNERSHIP</p><h3>HealthyMe is still evolving.</h3><p>I am open to conversations with organizations, community initiatives, health-tech programs and appropriate partners interested in helping validate, improve and responsibly expand the product.</p></div><a class="button light" href="#contact">Discuss HealthyMe</a></div>
+
+        <div class="roadmap" data-reveal><article class="current"><small>V1 · BUILT</small><h4>Working desktop application</h4></article><article><small>NEXT</small><h4>Mobile accessibility</h4></article><article><small>NEXT</small><h4>Explore low-connectivity environments</h4></article><article><small>FUTURE</small><h4>Community and institutional deployment</h4></article></div>
+      </div>
+    </section>
+
+    <section class="section hire-section" id="hire">
+      <div class="container center" data-reveal><p class="eyebrow">WORK WITH ME</p><h2>Need something built?</h2><p class="lead-small">I'm open to software development opportunities, web projects, technical collaborations and practical problems that need a software solution.</p><div class="service-grid"><span>Web Development</span><span>Python Development</span><span>Django Development</span><span>Custom Software</span><span>Database Applications</span></div><a class="button primary" href="#contact">Let's Work Together <span>↗</span></a></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container center" data-reveal><p class="eyebrow">CONTACT</p><h2>Let's build something useful.</h2><a class="email" href="mailto:wilsonprospero2008@gmail.com">wilsonprospero2008@gmail.com</a><div class="contact-grid">
+        <a href="mailto:wilsonprospero2008@gmail.com?subject=Hire%20Inquiry"><b>Hire</b><span>Software and web development opportunities.</span><em>Get in touch →</em></a>
+        <a href="mailto:wilsonprospero2008@gmail.com?subject=Collaboration"><b>Collaborate</b><span>Engineering and technology projects.</span><em>Get in touch →</em></a>
+        <a href="mailto:wilsonprospero2008@gmail.com?subject=HealthyMe%20Partnership"><b>HealthyMe</b><span>Partnership and product conversations.</span><em>Get in touch →</em></a>
+      </div></div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><div><b>Prosper W. Wilson</b><span>Software Developer · Web Developer · Technology Innovator</span><span>Liberia</span></div><a href="mailto:wilsonprospero2008@gmail.com">wilsonprospero2008@gmail.com</a><small>© <span id="year"></span> Prosper W. Wilson</small></div></footer>
+  <script src="src/js/main.js"></script>
+</body>
+</html>
